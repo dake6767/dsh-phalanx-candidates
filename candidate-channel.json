@@ -1,7 +1,4 @@
 {
   "schema": 1,
-  "candidate": "run-46851043935",
-  "targetVersion": "0.1.47",
-  "commit": "ee33a6f9ddb89be68f56d97810b8c96ab7daf2f3",
-  "manifestSha256": "4f87e02871a9c025cc977e8fe23710696251e48e128e9967d8c15bb6389aada9"
+  "candidate": null
 }
