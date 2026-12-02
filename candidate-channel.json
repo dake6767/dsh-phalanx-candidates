@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "candidate": "run-46721683997",
-  "targetVersion": "0.1.45",
-  "commit": "b2b7234a60b273c7b4f5218a23727ca77454db0b",
-  "manifestSha256": "eea47ad24dc76c10e4971ad601aff5293ad26655d2c7a9209fc79e9aaee9209d"
+  "candidate": "run-46826070524",
+  "targetVersion": "0.1.46",
+  "commit": "429bcf4000c4a446a781067017ff95350e885252",
+  "manifestSha256": "5113bd4ce7784e16ddec0907f3eb39e567dcb131f362a6adcab90935dfccd2c1"
 }
